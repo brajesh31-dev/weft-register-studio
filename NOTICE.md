@@ -1,0 +1,2 @@
+# Provenance
+Weft Register Studio is independently authored original fictional visual textile studies, code and geometric vector art. The public [Tsubame Framer marketplace listing](https://www.framer.com/marketplace/templates/tsubame/) informed broad craft-focused editorial storytelling only. No template, layout, source, original assets, text, branding or purchase acquired/copied. All graphic crossing matrices and ribbon illustrations are invented, not actual loom plans, weaving, material, engineering or production recommendations. No real client or license granted.
