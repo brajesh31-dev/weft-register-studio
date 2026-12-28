@@ -1,0 +1,2 @@
+# Contributing
+Propose substantial original visual or matrix behavior changes with precise evidence. Preserve fictional scope, stable36-state matrix, actual top-band order, exact repeated mapping, undo semantics and accessible cell buttons. Regenerate site and run independent model, static, actual app synthetic, HTTP and genuine Chrome if available. Do not include physical loom/production/material instructions, real customer data, copied craft artwork or false verification claims.
