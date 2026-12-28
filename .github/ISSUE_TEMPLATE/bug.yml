@@ -1,0 +1,16 @@
+name: Crossing draft defect
+description: Report a synthetic reproducible issue
+body:
+  - type: input
+    id: route
+    attributes:
+      label: Route and browser
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps, expected and observed behaviour
+      description: Use fictional examples only, never personal information.
+    validations:
+      required: true
