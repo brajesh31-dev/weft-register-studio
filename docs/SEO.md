@@ -1,0 +1,2 @@
+# SEO
+Project base controls generated paths, unique descriptive title/meta, Open Graph and canonical plus sitemap. Nine canonical routes; custom404 noindex with no canonical. Static original study images/text remain usable without JS. No actual textile client, maker profile, product, inventory, price, purchase, reviews or real material/production claim. Metadata accurately describes fictional graphic crossing studies.
