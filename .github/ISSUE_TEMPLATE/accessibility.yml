@@ -1,0 +1,9 @@
+name: Accessibility observation
+description: Report a concrete reading or interaction barrier
+body:
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Route, viewport, assistive method, steps and observed barrier
+    validations:
+      required: true
